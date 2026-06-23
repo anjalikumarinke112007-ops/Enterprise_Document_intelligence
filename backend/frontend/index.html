@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enterprise Document Intelligence</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h2>DocAI</h2>
+
+    <ul>
+        <li>Dashboard</li>
+        <li>Upload Document</li>
+        <li>AI Chat</li>
+        <li>Summary</li>
+    </ul>
+</div>
+
+<div class="main">
+
+    <div class="header">
+        <h1>Enterprise Document Intelligence Platform</h1>
+        <p>AI Powered Document Analysis & Search</p>
+    </div>
+
+    <div class="card">
+
+        <h3>Upload PDF</h3>
+
+        <input type="file" id="pdfFile">
+
+        <button onclick="uploadPDF()">Upload</button>
+    </div>
+
+    <div class="card">
+
+        <h3>Ask AI</h3>
+
+        <input
+        type="text"
+        id="filename"
+        placeholder="PDF Name">
+
+        <textarea
+        id="question"
+        placeholder="Ask a question about document"></textarea>
+
+        <button onclick="askQuestion()">
+            Ask AI
+        </button>
+
+        <button onclick="getSummary()">
+            Generate Summary
+        </button>
+        <button onclick="downloadSummary()">
+    📥 Download Summary PDF
+</button>
+
+    </div>
+
+    <div class="card">
+
+        <h3>AI Response</h3>
+
+        <div id="result">
+
+            Your response will appear here...
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
